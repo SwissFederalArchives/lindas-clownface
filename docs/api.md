@@ -150,8 +150,7 @@ Gets the current context's datasets
 <a name="any"></a>
 
 ## any() ⇒ <code>Clownface</code>
-Removes current pointers from the context and return an "any pointer".
-The returned object can be used to find any nodes in the dataset
+Removes current pointers from the context and return an "any pointer".The returned object can be used to find any nodes in the dataset
 
 **Kind**: global function  
 <a name="isList"></a>
@@ -229,14 +228,7 @@ Calls a defined callback function on each graph pointer, and returns an array th
 <a name="node"></a>
 
 ## node(values, [options]) ⇒ <code>Clownface</code>
-Creates graph pointer to one or more node(s)
-
-Depending on the value creates pointers to:
-
-- blank node context for null `values`
-- literal for string `values` and no `options` paramter
-- matching RDF/JS term
-- term created according to `options.type` parameter
+Creates graph pointer to one or more node(s)Depending on the value creates pointers to:- blank node context for null `values`- literal for string `values` and no `options` paramter- matching RDF/JS term- term created according to `options.type` parameter
 
 **Kind**: global function  
 <table>
@@ -344,8 +336,7 @@ Creates a graph pointer to nodes which are linked to the current pointer by `pre
 <a name="out"></a>
 
 ## out([predicates], [options]) ⇒ <code>Clownface</code>
-Creates a graph pointer to the result nodes after following a predicate, or after
-following any predicates in an array, starting from the subject(s) (current graph pointer) to the objects.
+Creates a graph pointer to the result nodes after following a predicate, or afterfollowing any predicates in an array, starting from the subject(s) (current graph pointer) to the objects.
 
 **Kind**: global function  
 <table>
@@ -368,9 +359,7 @@ following any predicates in an array, starting from the subject(s) (current grap
 <a name="has"></a>
 
 ## has(predicates, [objects]) ⇒ <code>Clownface</code>
-Creates a graph pointer to nodes which are subjects of predicates, optionally also with specific objects
-
-If the current context is empty, will check all potential subjects
+Creates a graph pointer to nodes which are subjects of predicates, optionally also with specific objectsIf the current context is empty, will check all potential subjects
 
 **Kind**: global function  
 <table>
