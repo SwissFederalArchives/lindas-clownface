@@ -1,7 +1,7 @@
-# clownface
+# lindas-clownface
 
-[![Build Status](https://travis-ci.org/rdf-ext/clownface.svg?branch=master)](https://travis-ci.org/rdf-ext/clownface)
-[![NPM Version](https://img.shields.io/npm/v/clownface.svg?style=flat)](https://npm.im/clownface)
+[![Build Status](https://github.com/SwissFederalArchives/lindas-clownface/workflows/CI/badge.svg)](https://github.com/SwissFederalArchives/lindas-clownface/actions)
+[![NPM Version](https://img.shields.io/npm/v/lindas-clownface.svg?style=flat)](https://npm.im/lindas-clownface)
 
 Clownface is a graph traversal library inspired by [Gremlin](http://tinkerpop.apache.org/)
 which allows to query any [RDF dataset](https://rdf.js.org/dataset-spec/) in a concise and readable way.
@@ -17,7 +17,7 @@ conditions to retrieve an answer. Clownface is there to help.
 The package is installed from npm:
 
 ```
-npm i -S clownface
+npm i -S lindas-clownface
 ```
 
 To start using it, an instance of [RDF/JS `DatasetCore`](https://rdf.js.org/dataset-spec/#datasetcore-interface) must be
@@ -69,4 +69,4 @@ We use the well known `<subject>` `<predicate>` `<object>` nomenclature for a tr
 
 # API
 
-A Typescript declaration package [`@types/clownface`](https://npm.im/@types/clownface) is available.
+A Typescript declaration package [`@types/clownface`](https://npm.im/@types/clownface) is available for the original clownface package.
